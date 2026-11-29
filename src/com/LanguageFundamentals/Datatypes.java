@@ -1,5 +1,4 @@
 package com.LanguageFundamentals;
-
 public class Datatypes {
 	
 	 byte item_count=3;
@@ -20,7 +19,6 @@ public class Datatypes {
       rounded_bill = (int) fb;
       final_bill = (double)fb;
       gradecode = (int) grade;
- 
  }
 public static void main(String[] args) {
 
@@ -28,12 +26,9 @@ public static void main(String[] args) {
 
      d1.method1();
 
-   
-
    System.out.println("Final bill is: " + d1.final_bill);
    System.out.println("Rounded bill is: " +d1.rounded_bill );
    System.out.println("Exact discount is: " + d1.Exact_discount);
    System.out.println("Grade code is: " + d1.gradecode);
-
 }
 }
