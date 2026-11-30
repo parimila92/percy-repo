@@ -4,16 +4,16 @@ public class Datatypes {
 	 byte item_count=3;
 	double item_price=500;
 	int discount=50;
-	char grade='A';
+	double final_bill;
 	int rounded_bill;
 	int gradecode;
-	double final_bill;
+	char grade='A';
 
    double Exact_discount= discount;
 	
  void method1() {
 	int subtotal= (int) (item_count*item_price);
-   
+  
    double fb = subtotal - (subtotal * Exact_discount / 100);
 
       rounded_bill = (int) fb;
