@@ -1,7 +1,7 @@
 package com.LanguageFundamentals;
 
 
-class Student1 {
+class Students1{
 	int id;
 	String name;
 	int age;
