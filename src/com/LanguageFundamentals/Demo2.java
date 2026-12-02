@@ -8,12 +8,9 @@ public class Demo2 {
 	    
   // System.out.println(UserAmount-PriceofPencil); // substraction
   //  System.out.println(UserAmount+PriceofPencil); // addition
-  System.out.println("pencils user can purchase:" +UserAmount/PriceofPencil); // gives quotient
-  System.out.println("balance amount is:" + UserAmount%PriceofPencil); // gives reminder
-  
-  
-  
-  
+  //  System.out.println(UserAmount*PriceofPencil); // multiply    
+  System.out.println("pencils user can purchase:" +UserAmount/PriceofPencil); // gives quotient 
+  System.out.println("balance amount is:" + UserAmount%PriceofPencil); // gives reminder value
   
 	}
 
