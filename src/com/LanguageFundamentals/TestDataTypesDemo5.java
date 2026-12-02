@@ -5,10 +5,10 @@ class Students1{
 	int id;
 	String name;
 	int age;
-	Address address;
+	Address3 address;
 }
 
-class Address {
+class Address3 {
 	int flat;
 	String plot;
 	String street;
@@ -24,11 +24,11 @@ public class TestDataTypesDemo5 {
 	public static void main(String[] args) {
 		System.out.println("main method started !!");
 
-		Student1 s1 = new Student1();
+		Students1 s1 = new Students1();
 		s1.id = 12;
 		s1.name = "Srikanth";
 		s1.age = 22;
-		s1.address = new Address();
+		s1.address = new Address3();
 
 		s1.address.flat = 123;
 		s1.address.plot = "LIG";

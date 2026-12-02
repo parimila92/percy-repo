@@ -15,7 +15,7 @@ enum Test {
 
 //Floating-point expressions are always strictly evaluated from source level 17. 
 //Keyword 'strictfp' is not required.
-public  strictfp class Student1 {
+public   class Student4 {
 
 	int roll_number;
 	String student_name;
@@ -44,9 +44,9 @@ public  strictfp class Student1 {
 		Scanner sc = new Scanner(System.in);
 		ArrayList<Integer> al = new ArrayList<>();
 
-		Student1 s = new Student1();
-		System.out.println(s.roll_number);// 0
-		System.out.println(s.student_name);// null
-		System.out.println(s.fee$);// 0.0
+		Student4 s1 = new Student4();
+		System.out.println(s1.roll_number);// 0
+		System.out.println(s1.student_name);// null
+		System.out.println(s1.fee$);// 0.0
 	}
 }
