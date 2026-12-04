@@ -2,6 +2,7 @@ package com.LanguageFundamentals.methods;
 
 import java.util.Scanner;
 
+// no return type with parameters
 public class Methodstype31 {
 
 	void main(String[] args) {
